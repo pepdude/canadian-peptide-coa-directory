@@ -16,7 +16,7 @@ Public COA &amp; cart-tested discount audit for Canadian &amp; North American re
 | 3 | VPeptide | `vpeptide.com` | **9.2/10** | 147 public COA cards (largely Janoshik) | AB & ON hubs, free $200+ CAD | `SAVE10` | **10% off** |
 | 4 | NovaEvum | `novaevum.ca` | **9.0/10** | 63 public COAs incl. named Janoshik reports | Free tracked Canada Post (no min) | `DAVID9TG` | **10% off** |
 | 5 | Riptide Peptide Labs | `riptidelabs.ca` | **8.8/10** | 48 COAs incl. SideChain HPLC-MS/MS PDFs | Canada & USA; free express $300+ | `SAVE10` | **15% off** |
-| 6 | NextEdge Peptides | `nextedgepeptides.com` | **8.7/10** | 110+ batch cards (CAD pricing) | Canada & USA Express (1–4 bus. days) | `SAVE` | **10% off** |
+| 6 | NextEdge Peptides | `nextedgepeptides.com` | **8.9/10** | 110+ batch cards (CAD pricing) | Canada & USA Express (1–4 bus. days) | `PEPTIDE10` | **10% off** |
 | 7 | Pure Peptide | `purepeptide.co` | **8.6/10** | 23 direct Janoshik links + 2 Testides PDFs | Vancouver B.C. Xpresspost ($15, free $99+ after code) | `SAVE10` | **20% off (1st order)** |
 | 8 | Great Northern Peptides | `greatnorthernpeptides.com` | **8.5/10** | Public archive (Freedom, PacifiCO, Janoshik) | Canada Post Express ($20, free $250+ after code) | `NORTH10` | **10% off** |
 | 9 | Standard Labs | `standardlabs.io` | **8.3/10** | 13+ purity & fill-weight PDFs | B.C. Canada Post ($15, free $99+ CAD) | `STANDARD10` | **10% off (`standardlabs.io` only)** |
@@ -63,3 +63,4 @@ Every test below was performed in a signed-out guest cart (stopping before order
 Full documentation rubrics, COA breakdowns, and updated Canadian vendor comparisons are maintained at **[Canada Peptide Reviews](https://canadapeptidereviews.com/coupons/)**.
 
 *Disclosure: Some coupon codes listed above are affiliate partner codes; editorial rubric scores are based strictly on public lab documentation, lot matching, and stated shipping policies.*
+
